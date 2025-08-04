@@ -1,70 +1,62 @@
-# Getting Started with Create React App
+# Gemini Frontend Clone Assignment
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+ Frontend Developer Role**
 
-## Available Scripts
+A modern Gemini-style AI chat interface built using React with simulated OTP login, chatroom management, AI conversations, image upload support, and modern UI/UX features.
 
-In the project directory, you can run:
+## 🚀 Live Demo
 
-### `npm start`
+👉 [Live Site](https://your-live-deployment-url.com)  
+(Deployed on Vercel or Netlify)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 📦 Tech Stack
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+| Feature               | Stack/Library                          |
+|----------------------|----------------------------------------|
+| Framework            | React (or Next.js 15)                  |
+| Styling              | Tailwind CSS                           |
+| State Management     | Zustand (or Redux)                     |
+| Form Validation      | React Hook Form + Zod                  |
+| Deployment           | Vercel or Netlify                      |
+| Image Handling       | Base64 / Preview URLs (no backend)     |
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## ✨ Features
 
-### `npm run build`
+### 1. 🔐 Authentication (OTP Login)
+- OTP-based login/signup with country code picker
+- Country codes fetched via `restcountries.com` API
+- Simulated OTP send/verify using `setTimeout`
+- Form validation with `React Hook Form + Zod`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 2. 📋 Dashboard
+- Chatroom list with create/delete functionality
+- Toast notifications for user actions
+- Debounced search bar to filter chatrooms
+- Data persistence using `localStorage`
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 3. 💬 Chat Interface
+- Full chat UI with:
+  - AI + User messages with timestamps
+  - Typing indicator: “Gemini is typing…”
+  - Simulated AI replies with throttling delays
+- Reverse infinite scroll to simulate pagination
+- Image uploads (preview or base64)
+- Copy-to-clipboard on message hover
+- Auto-scroll to latest messages
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 4. 🌍 Global UX
+- Mobile responsive layout
+- Dark mode toggle
+- Skeleton loaders during message loads
+- Accessible via keyboard for all core actions
 
-### `npm run eject`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+To run the 
+step 1 : npm install
+step 2 : npm start
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🧑‍💻 Folder Structure
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
