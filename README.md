@@ -1,5 +1,4 @@
-# Gemini Frontend Clone Assignment
-
+# Gemini Frontend Clone 
  Frontend Developer Role**
 
 A modern Gemini-style AI chat interface built using React with simulated OTP login, chatroom management, AI conversations, image upload support, and modern UI/UX features.
